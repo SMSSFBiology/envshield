@@ -1,0 +1,6 @@
+{
+  "name": "EnvShield",
+  "description": "100% local-first, privacy-focused .env security auditor, visual diff tool, and typed schema generator running entirely in your browser with zero network requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
